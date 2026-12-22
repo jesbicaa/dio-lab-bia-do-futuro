@@ -12,20 +12,18 @@ src/
 └── requirements.txt    # Dependências
 ```
 
-## Exemplo de requirements.txt
+## requirements.txt
 
 ```
-streamlit
-openai
-python-dotenv
+streamlit>=1.38.0
+openai>=1.50.0
+python-dotenv>=1.0.1
+pandas>=2.2.0
 ```
 
 ## Como Rodar
 
 ```bash
-# Instalar dependências
-pip install -r requirements.txt
-
-# Rodar a aplicação
-streamlit run app.py
+pip install -r src/requirements.txt
+streamlit run src/app.py
 ```
