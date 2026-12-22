@@ -1,0 +1,41 @@
+{
+  "categorias_referencia": [
+    {
+      "padrao_descricao": "STREAMING VIDEO X",
+      "tipo": "Assinatura de Video",
+      "categoria": "Entretenimento",
+      "alerta_reajuste": true
+    },
+    {
+      "padrao_descricao": "APP MUSICA Y",
+      "tipo": "Assinatura de Musica",
+      "categoria": "Entretenimento",
+      "alerta_reajuste": true
+    },
+    {
+      "padrao_descricao": "APP MUSICA Z",
+      "tipo": "Assinatura de Musica",
+      "categoria": "Entretenimento",
+      "alerta_reajuste": true
+    },
+    {
+      "padrao_descricao": "SERVICO NUVEM 100GB",
+      "tipo": "Armazenamento em Nuvem",
+      "categoria": "Produtividade",
+      "alerta_reajuste": true
+    },
+    {
+      "padrao_descricao": "TARIFA PACOTE SERV",
+      "tipo": "Tarifa Bancaria",
+      "categoria": "Servicos Bancarios",
+      "alerta_reajuste": true,
+      "dica_verificacao": "Verificar com o banco a disponibilidade de pacote gratuito de servicos essenciais."
+    },
+    {
+      "padrao_descricao": "PAG*",
+      "tipo": "Descricao Ambigua",
+      "categoria": "Nao Identificado",
+      "exigir_confirmacao_usuario": true
+    }
+  ]
+}

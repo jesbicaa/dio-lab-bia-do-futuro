@@ -1,0 +1,31 @@
+data,descricao,categoria,valor,metodo_pagamento
+2026-10-02,SUPERMERCADO CENTRAL,Alimentacao,-420.5,Debito
+2026-10-05,TARIFA PACOTE SERV,Tarifa Bancaria,-32.0,Debito Automatico
+2026-10-08,APP MUSICA Y,Assinatura,-21.9,Cartao de Credito
+2026-10-09,APP MUSICA Z,Assinatura,-27.9,Cartao de Credito
+2026-10-10,STREAMING VIDEO X,Assinatura,-39.9,Cartao de Credito
+2026-10-12,FARMACIA SAUDE,Saude,-85.4,Cartao de Credito
+2026-10-14,PAG*APPSTORE123,Outros,-29.9,Cartao de Credito
+2026-10-18,SERVICO NUVEM 100GB,Assinatura,-19.9,Cartao de Credito
+2026-10-20,RESTAURANTE SABOR,Alimentacao,-64.0,PIX
+2026-10-25,ENERGIA ELETRICA,Moradia,-182.3,Debito Automatico
+2026-11-01,SUPERMERCADO CENTRAL,Alimentacao,-450.0,Debito
+2026-11-05,TARIFA PACOTE SERV,Tarifa Bancaria,-32.0,Debito Automatico
+2026-11-08,APP MUSICA Y,Assinatura,-21.9,Cartao de Credito
+2026-11-09,APP MUSICA Z,Assinatura,-27.9,Cartao de Credito
+2026-11-10,STREAMING VIDEO X,Assinatura,-39.9,Cartao de Credito
+2026-11-14,PAG*APPSTORE123,Outros,-29.9,Cartao de Credito
+2026-11-15,PADARIA ESQUINA,Alimentacao,-38.5,PIX
+2026-11-18,SERVICO NUVEM 100GB,Assinatura,-19.9,Cartao de Credito
+2026-11-22,POSTO COMBUSTIVEL,Transporte,-190.0,Cartao de Credito
+2026-11-25,ENERGIA ELETRICA,Moradia,-175.8,Debito Automatico
+2026-12-02,SUPERMERCADO CENTRAL,Alimentacao,-489.2,Debito
+2026-12-05,TARIFA PACOTE SERV,Tarifa Bancaria,-32.0,Debito Automatico
+2026-12-08,APP MUSICA Y,Assinatura,-21.9,Cartao de Credito
+2026-12-09,APP MUSICA Z,Assinatura,-27.9,Cartao de Credito
+2026-12-10,STREAMING VIDEO X,Assinatura,-49.9,Cartao de Credito
+2026-12-14,PAG*APPSTORE123,Outros,-29.9,Cartao de Credito
+2026-12-16,ACADEMIA CORPO,Saude,-119.9,Cartao de Credito
+2026-12-18,SERVICO NUVEM 100GB,Assinatura,-19.9,Cartao de Credito
+2026-12-19,SERVICO NUVEM 100GB,Assinatura,-19.9,Cartao de Credito
+2026-12-20,RESTAURANTE SABOR,Alimentacao,-92.0,PIX

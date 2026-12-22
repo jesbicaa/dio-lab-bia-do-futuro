@@ -1,0 +1,8 @@
+{
+  "nome": "João Silva",
+  "meta_economia_mensal_brl": 100.0,
+  "frequencia_alertas": "semanal",
+  "tolerancia_reajuste_percentual": 5.0,
+  "preferencia_comunicacao": "informal-profissional",
+  "observacoes": "Perfil utilizado pelo agente Faro apenas para personalizacao de nome e metas de economia; nao utilizado para recomendacao de investimentos."
+}
