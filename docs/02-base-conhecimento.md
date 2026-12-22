@@ -10,6 +10,7 @@ Descreva se usou os arquivos da pasta `data`, por exemplo:
 | `historico_atendimento.csv` | CSV | Contextualizar interações anteriores (ex: assinaturas que o usuário já disse que quer manter ou que confirmou não reconhecer). |
 | `perfil_investidor.json` | JSON | Reaproveitado apenas para identificar dados básicos do cliente (nome e perfil de alerta/meta de economia mensal); não é usado para recomendar investimentos. |
 | `produtos_financeiros.json` | JSON | **Não utilizado** no escopo principal (o Faro não indica produtos financeiros nem investimentos). |
+| `catalogo_assinaturas.json` | JSON | Lista de referência com nomes comerciais comuns em faturas (streamings, apps, serviços de nuvem, tarifas) para ajudar a categorizar cobranças. |
 
 ---
 
